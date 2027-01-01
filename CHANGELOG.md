@@ -14,4 +14,4 @@ Format nach [Keep a Changelog](https://keepachangelog.com/de/1.1.0/).
 - Bereich „Rückblick“ mit Links zu /yogaundgong/ und /kundalinieifel/, Kontaktadresse, Xing- und LinkedIn-Verweis, Anschrift im Impressum
 
 ### Geändert
-- Datenschutz: Hosting und E-Mail-Kontakt neu gefasst, eigener Abschnitt Widerspruchsrecht; Impressum: Telefonnummer ergänzt
+- Datenschutz: Hosting (auch `yogaundgong/`) und E-Mail-Kontakt neu gefasst, eigener Abschnitt Widerspruchsrecht; Impressum: Telefonnummer ergänzt

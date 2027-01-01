@@ -10,6 +10,6 @@ verarbeitungen:
   - {name: E-Mail-Kontakt, verantwortlich: Bernd Marnau, status: entwurf}
 offene_punkte:
   - Anschrift und Impressumsart (privat oder geschäftsmäßig)
-  - "Logfiles: Löschung oder Abschaltung von Protokollen, AWStats und Webalizer in cPanel einrichten; Text von yogaundgong/ angleichen"
+  - "Logfiles: Löschung oder Abschaltung von Protokollen, AWStats und Webalizer in cPanel einrichten"
   - "AVV mit DomainFactory: im Text nicht erwähnt"
   - Rechtliche Prüfung beider Texte
